@@ -10,8 +10,8 @@
 | Location | JUD. IAŞI, COM. COTNARI,  , CORP C28. CF 60835 |
 | Website | [https://www.cotnari.ro](https://www.cotnari.ro) |
 | Careers | [https://www.bestjobs.eu/company-profile/cramele-cotnari](https://www.bestjobs.eu/company-profile/cramele-cotnari), [https://www.ejobs.ro/company/cotnari/304021](https://www.ejobs.ro/company/cotnari/304021) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-08T17:28:41.639Z_
+_Generated: 2026-12-09T19:39:58.995Z_
